@@ -1,5 +1,5 @@
 # Wafed
-### Wafed is a UI/UX design project for a mobile application that connects university students with housing providers and potential roommates, helping students find safe, suitable, verified accommodation, and compatible living partners near their universities. The app makes the process easier through smart search, filters, verified listings, roommate matching preferences, and in-app chat for direct communication between students and housing providers.
+### Wafed is a UI/UX design project for a website and a mobile app that connects university students with verified housing providers and compatible roommates, making the search for student housing simple, safe, and trusted.
 
 ---
 
@@ -18,7 +18,16 @@
 
 ##  Project Overview
 
-Wafed is a UI/UX design project for a mobile app that helps university students find safe, suitable, and verified housing near their universities. It addresses common problems such as unreliable listings, lack of information, and difficulty comparing suitable housing options, while also helping students find compatible roommates. The project will be presented as a mobile app UI/UX prototype, showcasing the main user journey, key features, and overall experience from searching for housing and matching with roommates to communicating with housing providers.
+Wafed is a UI/UX design project for a **website and a mobile application** that help university students find safe, suitable, and verified housing near their universities, while giving property owners a trusted channel to reach the right students.
+
+Students who move away from home often face scattered listings across different platforms and social media groups, unclear property details, unknown distances and transportation options to campus, unreliable or misleading ads, and difficulty finding a compatible roommate. On the other side, housing providers struggle to reach serious students, present their properties in an organized way, filter out irrelevant inquiries, and manage listings and requests in one place.
+
+Wafed addresses both sides in a single ecosystem:
+
+- **For students:** advanced search with filters (price, location, university, amenities), verified listings and owners, roommate matching based on budget and lifestyle, distance and transportation info to campus, and direct in-app chat with housing providers.
+- **For housing providers:** a dedicated dashboard to add and edit properties, upload photos and details, manage listings, and handle booking requests, with an admin verification step to build trust.
+
+The **website** and the **mobile app** share one design language and one data model, so a listing published on one platform appears consistently on the other. The project covers the full design process: user research and custom personas, SWOT and competitor analysis, user flows for students and owners, wireframes, a design system (colors, typography, components), high-fidelity UI for web and mobile, and interactive prototypes for both platforms, showcasing the complete journey from searching for housing and matching with roommates to communicating with housing providers and confirming a booking.
 
 ---
 
